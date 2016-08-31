@@ -1,12 +1,10 @@
-![mahua](mahua-logo.jpg)
+![mahua](https://github.com/wbj0110/search-parent/blob/master/doc/img/log.jpg)
 
-搜索相关客户端
-
-提供一下功能
-1.solr5.x.x的搜索客户端api,java api 或者rest
-2.es2.x.x的搜索客户端api,java api 或者rest
-3.基于neo4j的同义词词典(无向图)构建
-4.基于solr5的推荐系统(协同过滤,基于内容的推荐(more like this的应用),基于类目的推荐)
+##功能简介
+*solr5.x.x的搜索客户端api,java api 或者rest
+*es2.x.x的搜索客户端api,java api 或者rest
+*基于neo4j的同义词词典(无向图)构建
+*基于solr5的推荐系统(协同过滤,基于内容的推荐(more like this的应用),基于类目的推荐)
 
 
 
